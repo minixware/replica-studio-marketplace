@@ -2,8 +2,6 @@
 
 Replica 复刻工坊（`replica-studio` v1.0.0）的 GitHub 分发仓库。插件包含 11 个 clean-room 应用复刻技能；所有 Python 工具均为标准库实现并内联在 `SKILL.md` 中，无 pip 依赖、无外部脚本路径。
 
-本页只说明如何从 GitHub 获取插件文件；不描述通过 WorkBuddy 插件市场添加或安装的流程。
-
 ## 从 GitHub 下载安装
 
 1. 在本仓库页面点击 `Code` → `Download ZIP` 下载压缩包；或使用 Git 克隆：
