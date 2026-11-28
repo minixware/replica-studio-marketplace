@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "replica-studio",
+  "version": "1.0.0",
+  "description": "Clean-room app replication workflow: reverse-map, rebuild, test, score parity, analyze feedback, rebrand and prep release.",
+  "author": {
+    "name": "miniware"
+  },
+  "repository": "https://github.com/Jakeschincariol/replica-skill",
+  "license": "MIT",
+  "keywords": ["replica", "clean-room", "product-research", "parity", "rebrand", "release"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "Replica 复刻工坊",
+          "en": "Replica Studio"
+        },
+        "description": {
+          "zh": "按功能与流程复刻一个应用：逆向测绘、重建、测试评分、差评分析、更名与上线预检，全程 clean-room。",
+          "en": "Clean-room app replication: reverse-map features, rebuild, test and score parity, analyze real feedback, rebrand, and prep release."
+        }
+      }
+    }
+  }
+}

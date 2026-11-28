@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Replica Studio">
+  <rect width="64" height="64" rx="14" fill="#F5F7FB"/>
+  <rect x="11" y="13" width="30" height="30" rx="5" fill="none" stroke="#2F5BEA" stroke-width="3" stroke-dasharray="5 4"/>
+  <rect x="23" y="21" width="30" height="30" rx="5" fill="#E6F1FB" stroke="#2F5BEA" stroke-width="3"/>
+  <path d="M31 36l5 5 10-11" fill="none" stroke="#2F5BEA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "replica-studio-marketplace",
+  "description": "Clean-room app replication skills: recon, architecture, build, QA, parity, feedback mining, rebrand and release.",
+  "plugins": [
+    {
+      "name": "replica-studio",
+      "source": "./replica-studio",
+      "description": "11 skills for clean-room app replication, with inline standard-library tools and no external dependencies.",
+      "version": "1.0.0"
+    }
+  ]
+}
